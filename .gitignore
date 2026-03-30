@@ -1,0 +1,10 @@
+# Artefactos generados y ficheros del sistema
+*.docx
+*Zone.Identifier
+
+# Foundry — artefactos de compilación y caché
+foundry-audit/out/
+foundry-audit/cache/
+
+# Dependencias de Foundry (instalar con: forge install foundry-rs/forge-std)
+foundry-audit/lib/
